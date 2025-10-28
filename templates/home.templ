@@ -1,0 +1,37 @@
+package templates
+
+templ HomePage() {
+	@Base("Home - Go Micro Template", homeContent())
+}
+
+templ homeContent() {
+	@PublicNav()
+	<div class="content" style="text-align: center; padding: 4rem 2rem;">
+		<h1 style="font-size: 3rem; margin-bottom: 1rem;">Welcome to Go Micro Template</h1>
+		<p style="font-size: 1.25rem; color: #6c757d; margin-bottom: 2rem;">
+			A modern web application with authentication, role-based access control, and HTMX integration.
+		</p>
+		<div style="margin-top: 2rem;">
+			<a href="/login" class="btn" style="margin-right: 1rem; font-size: 1.1rem; padding: 1rem 2rem;">
+				Login
+			</a>
+			<a href="/signup" class="btn btn-secondary" style="font-size: 1.1rem; padding: 1rem 2rem;">
+				Sign Up
+			</a>
+		</div>
+		<div style="margin-top: 4rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; max-width: 900px; margin-left: auto; margin-right: auto;">
+			<div class="card" style="text-align: center;">
+				<h3>🔐 Secure Authentication</h3>
+				<p class="text-muted">Session-based auth with role management</p>
+			</div>
+			<div class="card" style="text-align: center;">
+				<h3>⚡ HTMX Powered</h3>
+				<p class="text-muted">Dynamic interactions without JavaScript</p>
+			</div>
+			<div class="card" style="text-align: center;">
+				<h3>🎯 Role-Based Access</h3>
+				<p class="text-muted">User, Moderator, and Admin roles</p>
+			</div>
+		</div>
+	</div>
+}
